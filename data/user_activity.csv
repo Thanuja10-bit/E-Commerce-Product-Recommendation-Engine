@@ -1,0 +1,10 @@
+UserID,ProductID,Action
+U001,P101,search
+U001,P103,purchase
+U001,P104,cart
+U002,P102,purchase
+U002,P101,search
+U002,P105,cart
+U003,P103,purchase
+U003,P104,search
+U003,P101,cart
